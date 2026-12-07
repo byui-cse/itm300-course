@@ -44,29 +44,15 @@ Complete the [AWS Certification Official Practice Exam](https://explore.skillbui
 
 Step 1: Login to AWS Skill Buiilder
 
-* Go to [https://explore.skillbuilder.aws/](https://explore.skillbuilder.aws/){:target="_blank"}
-* Choose "Sign in" at the upper right 
-* Select "SIGN IN TO AWS SKILL BUILDER"
-* Choose "AWS Builder ID" option.  
-* Complete the Create AWS Builder ID setup
-* <span class='amz-orange-button'>Accept terms</span>
+* Go to [https://explore.skillbuilder.aws/](https://skillbuilder.aws/category/exam-prep/cloud-practitioner-foundational-CLF-C02){:target="_blank"}
 
-Step 2: Enroll in the AWS Certification Official Practice Question Set course (Practice Exam)
+Step 2: Enroll in the Official Practice Question Set: AWS Certified Cloud Practitioner (CLF-C02 - English)
 
-* Click on Learner dashboard and scroll down to the search bar
-* Filter by language (English)
-* Search for **Exam Prep Official Question Set** select Exam Prep Official Question Set: AWS Certified Cloud Practitioner (CLF-C02 - English)
-ID: E-19W3MD
-* ![Official Practice Question Set]({{URLROOT}}/shared/img/exam-prep-offiical-question-set.jpg)
-* Choose "Enroll"
-* Choose "Start Learning Now"
+* Click on ![Official Practice Question Set]({{URLROOT}}/shared/img/official-practice-exam.png)
+* Choose "Sign up or sign in to enroll"
+* Create an account
 
 Step 3: Take the exam
-
-* Click Next
-* Click <span class='amz-orange-button'>Start Here</span>
-* See more
-* Click Start
 
 Step 4: Submit the screen capture of your score
 

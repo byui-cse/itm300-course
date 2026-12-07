@@ -147,9 +147,9 @@
 </ol>
 <h2 id="connect-to-the-ec2-instance">Connect to the EC2 Instance</h2>
 <h2 id="mount-the-drive">mount the drive</h2>
-<pre class="codehilite"><code>sudo mkdir /mnt/efs
+<div class="codehilite"><pre><span></span><code>sudo mkdir /mnt/efs
 sudo mkdir /mnt/efs/fs1
-</code></pre>
+</code></pre></div>
 
 <p>Go out to your EFS console</p>
 <ol>
@@ -195,24 +195,24 @@ sudo mkdir /mnt/efs/fs1
 </ol>
 <p>Connect to the server</p>
 <p>Make sure both checks pass to ensure that the mount has been added and that permissions have been given</p>
-<pre class="codehilite"><code>cd /mnt/efs/fs1
+<div class="codehilite"><pre><span></span><code>cd /mnt/efs/fs1
 
 ls -la
-</code></pre>
+</code></pre></div>
 
 <p>Now you can create files on either ec2 instance and have it show up on the other</p>
-<pre class="codehilite"><code>touch &quot;first.txt&quot;
-</code></pre>
+<div class="codehilite"><pre><span></span><code>touch &quot;first.txt&quot;
+</code></pre></div>
 
 <p>switch to the other computer</p>
-<pre class="codehilite"><code>ls -la
+<div class="codehilite"><pre><span></span><code>ls -la
 
 touch &quot;second.txt&quot;
-</code></pre>
+</code></pre></div>
 
 <p>switch back to first ec2 instance</p>
-<pre class="codehilite"><code>ls -la
-</code></pre>
+<div class="codehilite"><pre><span></span><code>ls -la
+</code></pre></div>
 	</article>
 	<script src="https://byui-cse.github.io/itm300-course/shared/lib/highlight/highlight.pack.js"></script>
 	<script src="https://byui-cse.github.io/itm300-course/shared/lib/katex/katex.min.js"></script>
